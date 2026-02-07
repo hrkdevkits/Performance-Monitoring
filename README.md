@@ -1,5 +1,7 @@
 # 🚀 Performance Monitoring SDK
 
+[![](https://jitpack.io/v/hrkdevkits/Performance-Monitoring.svg)](https://jitpack.io/#hrkdevkits/Performance-Monitoring) 
+
 A lightweight Android SDK for monitoring real-time app performance metrics.
 
 Track critical performance indicators such as:
@@ -11,6 +13,8 @@ Track critical performance indicators such as:
 - 🌐 Network Latency Tracking
 
 All metrics are exposed through a single, unified callback API.
+
+![Performance Monitoring SDK](performance-sdk/src/main/assets/poster.png)
 
 ---
 
