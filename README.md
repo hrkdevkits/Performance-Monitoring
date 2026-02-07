@@ -1,8 +1,22 @@
-# Performance Monitoring SDK
+# 🚀 Performance Monitoring SDK
 
-Android SDK to track app performance: **app start time**, **frame drops**, **ANR detection**, **memory usage**, and **network latency**. Expose metrics via a single callback API.
+A lightweight Android SDK for monitoring real-time app performance metrics.
 
-**Repository:** [https://github.com/hrkdevkits/Performance-Monitoring](https://github.com/hrkdevkits/Performance-Monitoring)
+Track critical performance indicators such as:
+
+- 🚀 App Start Time (Cold & Warm)
+- 🎞 Frame Drops (UI Jank Detection)
+- ⏳ ANR Detection (Main Thread Blocking)
+- 🧠 Memory Usage Monitoring
+- 🌐 Network Latency Tracking
+
+All metrics are exposed through a single, unified callback API.
+
+---
+
+## 📌 Repository
+
+[https://github.com/hrkdevkits/Performance-Monitoring](https://github.com/hrkdevkits/Performance-Monitoring)
 
 ---
 
